@@ -1,10 +1,10 @@
 {
-    "reply_to_timestamp": 1797514538,
-    "processed_at": 1797539196.2912083,
+    "reply_to_timestamp": 1797546060,
+    "processed_at": 1797569845.4592323,
     "gradients_for_eye": [
-        0.0069,
-        0.0198
+        0.0068,
+        0.0197
     ],
     "quantum_proof": "shake256_verified",
-    "hyper_consensus": 0.916
+    "hyper_consensus": 0.9163
 }
